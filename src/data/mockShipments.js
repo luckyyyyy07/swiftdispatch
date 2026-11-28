@@ -2,8 +2,8 @@
 const mockShipments = [
   {
     id: "SD1001",
-    sender: "Lokesh",
-    receiver: "Rahul",
+    sender: "Lucky",
+    receiver: "kusu",
     currentLocation: "Guntur",
     status: "IN_TRANSIT",
     bookingDate: "2026-11-27",
@@ -24,8 +24,8 @@ const mockShipments = [
   },
   {
     id: "SD1003",
-    sender: "Ravi",
-    receiver: "Kiran",
+    sender: "shiva",
+    receiver: "parvati",
     currentLocation: "Bengaluru",
     status: "DELIVERED",
     bookingDate: "2026-11-25",
